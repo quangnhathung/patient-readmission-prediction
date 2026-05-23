@@ -1,0 +1,18 @@
+# Python, Môi trường
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Dữ liệu & Models (Không bao giờ push data và model weights lên Git)
+data/setup-enviroment.txt
+api_assets/
+*.json
+*.model
+
+# Biểu đồ
+# visualizations/
+# Cấu hình IDE
+.vscode/
+.idea/
